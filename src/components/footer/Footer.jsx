@@ -22,7 +22,7 @@ const Footer = () => {
 
       <div className="footer__copyright">
         <small>&copy; Kevin Blanco 2023.</small>{' '}
-        <small><a href='https://github.com/greensharpie/kevin-blanco' target='_blank'>Portfolio Repo</a></small>
+        <small><a href='https://github.com/greensharpie/kevin-blanco' target='_blank' rel='noopener noreferrer'>Portfolio Repo</a></small>
       </div>
     </footer>
   )
